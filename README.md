@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="https://media.discordapp.net/attachments/1491178926217887857/1572984524000862448/image.png?ex=6b005b7f&is=6aff09ff&hm=6e61b76cf0b46f0a119e2bf936adb09520758db507c0e95f353dab036d4c5ebe&format=webp&quality=lossless" width="100%" />
+  <img src="https://media.discordapp.net/attachments/1408923363975368909/1578853248566165535/image.png?ex=6b15b52c&is=6b1463ac&hm=3dc52c1d6a6c8e994a0c05a8a32a046072e2ee4853f8065f0578f9cf6b78a1ba&format=webp&quality=lossless" width="100%" />
 
   <br>
 
