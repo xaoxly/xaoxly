@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="blob:https://discord.com/a9ab3d10-1a7d-49ce-9824-a1eed0992f69" width="70%" />
+  <img src="https://media.discordapp.net/attachments/1408923363975368909/1581452033146360070/readme.webp_Wyciecie.png?ex=6b1f297a&is=6b1dd7fa&hm=4c2808f0a12d985c16ddd8cf25ecd95a1ecab8c857955c6aca906ee9886e0a9d&format=webp&quality=lossless" width="70%" />
 
   <br>
 
