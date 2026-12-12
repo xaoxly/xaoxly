@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="https://media.discordapp.net/attachments/1491178926217887857/1578853813534859295/image.png?ex=6b1ba472&is=6b1a52f2&hm=4d09fc964776aba138ecff68026c3447c7610ec467e7e5202d77a9a7cf34bc33&format=webp&quality=lossless" width="70%" />
+  <img src="blob:https://discord.com/a9ab3d10-1a7d-49ce-9824-a1eed0992f69" width="70%" />
 
   <br>
 
