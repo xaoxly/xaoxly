@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="https://media.discordapp.net/attachments/1408923363975368909/1581452033146360070/readme.webp_Wyciecie.png?ex=6b1f297a&is=6b1dd7fa&hm=4c2808f0a12d985c16ddd8cf25ecd95a1ecab8c857955c6aca906ee9886e0a9d&format=webp&quality=lossless" width="70%" />
+  <img src="https://media.discordapp.net/attachments/1408923363975368909/1581452693870874774/readme.png?ex=6b1f2a18&is=6b1dd898&hm=4aca73f6bf1cbeb36f0de6faab33d0e546b8f062b2d6e825269f963613483194&format=webp&quality=lossless&width=365&height=384" width="70%" />
 
   <br>
 
