@@ -1,7 +1,8 @@
 
 <div align="center">
 
-  <img src="file:///C:/Users/AdminPC/OneDrive/Pulpit/readme.webp" width="70%" />
+  <img width="793" height="833" alt="my baby readme" src="https://github.com/user-attachments/assets/02e41246-2d06-4d7a-a703-a599bbc9aa05" />
+
 
   <br>
 
