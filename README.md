@@ -1,7 +1,8 @@
 
 <div align="center">
 
-  <img width="793" height="833" alt="my baby readme" src="https://github.com/user-attachments/assets/02e41246-2d06-4d7a-a703-a599bbc9aa05" />
+ <img width="460" height="567" alt="SharedScreenshotph1ilza" src="https://github.com/user-attachments/assets/23d4b07f-ff6a-4582-b40e-761dff4ec25d" />
+
 
 
   <br>
