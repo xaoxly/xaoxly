@@ -1,7 +1,7 @@
 
 <div align="center">
 
- <img width="1920" height="1580" alt="image" src="https://github.com/user-attachments/assets/3c94a5aa-21c2-443b-a44a-1c19e5b74a11" />
+<img width="2220" height="1580" alt="Projekt bez nazwy (3) (1)" src="https://github.com/user-attachments/assets/f0fa4144-3386-4600-9c2c-7fda0ea5a967" />
 
 
   <br>
@@ -22,4 +22,5 @@
 Hi I'm [@xaoxly](https://github.com/xaoxly), I'm a friend of [@c-p3usion](https://github.com/c-p3usion) and a secret underground worker of [@f1refist](https://github.com/f1refist).
 
 </div>
+
 
