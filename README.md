@@ -1,9 +1,8 @@
 
 <div align="center">
 
- <img width="1140" height="1180" alt="Projekt-bez-nazwy-2-1--removebg-preview" src="https://github.com/user-attachments/assets/a2239797-3a22-4fe3-a330-d5b84ad9c136" />
-
-
+ 
+<img width="1920" height="1080" alt="Projekt bez nazwy (2) (1)" src="https://github.com/user-attachments/assets/fabfa5e7-bd8f-4126-82d2-3c9f8ea0fcfd" />
 
   <br>
 
