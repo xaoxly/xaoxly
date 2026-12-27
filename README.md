@@ -2,7 +2,7 @@
 <div align="center">
 
  
-<img width="1920" height="1380" alt="Projekt bez nazwy (2) (1)" src="https://github.com/user-attachments/assets/fabfa5e7-bd8f-4126-82d2-3c9f8ea0fcfd" />
+<img width="1920" height="1580" alt="Projekt bez nazwy (2) (1)" src="https://github.com/user-attachments/assets/fabfa5e7-bd8f-4126-82d2-3c9f8ea0fcfd" />
 
   <br>
 
