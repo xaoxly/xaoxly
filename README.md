@@ -16,12 +16,21 @@
 
 </div>
 
-<details>
-  <summary>ponytown awards</summary>
 
-  @PT-Badges ([https://github.com/PT-Badges](https://github.com/PT-Badges))
+<div align="center">
+
+<details>
+  <summary><b>ponytown awards</b></summary>
+
+  <br>
+
+  <a href="https://github.com/PT-Badges">@PT-Badges</a>
 
 </details>
+
+</div>
+
+
 
 <div align="center">
 
