@@ -16,6 +16,12 @@
 
 </div>
 
+<details>
+  <summary>ponytown awards</summary>
+
+  @PT-Badges ([https://github.com/PT-Badges](https://github.com/PT-Badges))
+
+</details>
 
 <div align="center">
 
